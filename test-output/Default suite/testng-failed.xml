@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="minoptest.MinopEmsTest">
+        <methods>
+          <include name="EMS_026"/>
+          <include name="EMS_027"/>
+          <include name="deleteEmployeeDataHardCoded"/>
+          <include name="EMS_028"/>
+          <include name="runOnce"/>
+          <include name="EMS_029"/>
+          <include name="EMS_033"/>
+          <include name="EMS_034"/>
+          <include name="EMS_035"/>
+          <include name="EMS_036"/>
+          <include name="EMS_030"/>
+          <include name="EMS_031"/>
+          <include name="EMS_037"/>
+          <include name="EMS_038"/>
+          <include name="EMS_039"/>
+          <include name="EMP_Login"/>
+          <include name="EMS_044"/>
+          <include name="EMS_045"/>
+          <include name="EMS_001"/>
+          <include name="EMS_046"/>
+          <include name="EMS_002"/>
+          <include name="EMS_047"/>
+          <include name="Login"/>
+          <include name="EMS_040"/>
+          <include name="EMS_041"/>
+          <include name="EMS_042"/>
+          <include name="EMS_043"/>
+          <include name="Logout_method"/>
+          <include name="launchDriver"/>
+          <include name="cleanUp"/>
+          <include name="EMS_048"/>
+          <include name="EMS_004"/>
+          <include name="EMS_049"/>
+          <include name="EMS_005"/>
+          <include name="EMS_006"/>
+          <include name="EMS_007"/>
+          <include name="EMS_012"/>
+          <include name="EMS_013"/>
+          <include name="EMS_014"/>
+          <include name="EMS_010"/>
+          <include name="Logout_Method"/>
+          <include name="EMS_050"/>
+          <include name="EMS_019"/>
+          <include name="EMS_015"/>
+          <include name="EMS_016"/>
+          <include name="EMS_017"/>
+          <include name="EMS_018"/>
+          <include name="EMS_022"/>
+          <include name="EMS_023"/>
+          <include name="EMS_024"/>
+          <include name="EMS_025"/>
+          <include name="EMS_020"/>
+          <include name="EMS_021"/>
+          <include name="Aftermethod"/>
+        </methods>
+      </class> <!-- minoptest.MinopEmsTest -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
